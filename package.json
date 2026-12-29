@@ -1,0 +1,23 @@
+{
+  "name": "time-map",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "An interactive illustrated timeline of world history, 3300 BCE to 2000 CE.",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build && node scripts/notices.mjs",
+    "preview": "vite preview --host 127.0.0.1",
+    "test": "npm run build && node scripts/test.mjs",
+    "offline": "node scripts/export.mjs"
+  },
+  "dependencies": {
+    "react": "19.2.7",
+    "react-dom": "19.2.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "1.61.0",
+    "@vitejs/plugin-react": "6.0.2",
+    "vite": "8.0.16"
+  }
+}
